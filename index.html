@@ -3,538 +3,464 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>최정원 · 안드로이드 엔지니어</title>
-<meta name="description" content="차량이 보내는 신호를 앱이 이해하게 만듭니다. OBD2·블루투스 통신 파싱부터 결제·광고·안드로이드 오토까지 맡고 있는 안드로이드 엔지니어.">
-<link rel="stylesheet" href="css/style.css">
+<title>최정원 · 안드로이드 엔지니어 포트폴리오</title>
+<meta name="description" content="차량 진단 앱 인포카 · 인포카 비즈 · 인포카 EV의 Android를 맡고 있는 최정원의 포트폴리오입니다.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-
-<div id="progressBar" aria-hidden="true"></div>
-
-<nav class="nav" aria-label="주요 섹션">
-  <a href="#top" class="nav-logo mono">JW<span class="acc">.</span></a>
-  <div class="nav-links">
+<div class="progress"><i id="bar"></i></div>
+<nav class="nav">
+  <a class="name" href="#top">최정원</a>
+  <div class="links">
     <a href="#intro">소개</a>
     <a href="#career">경력</a>
-    <a href="#stack">기술</a>
-    <a href="#how">일하는 방식</a>
+    <a href="#skills">기술</a>
+    <a href="#approach">일하는 방식</a>
     <a href="#work">프로젝트</a>
-    <a href="#contact" class="nav-cta">연락처</a>
+    <a class="on" href="#contact">연락처</a>
   </div>
 </nav>
 
-<!-- ScrollSmoother 래퍼 — 고정 요소(nav·progressBar)는 반드시 이 바깥에 둔다 -->
-<div id="smooth-wrapper">
-<div id="smooth-content">
-
-<!-- ============ HERO ============ -->
-<header id="top" class="hero">
-  <canvas id="net" aria-hidden="true"></canvas>
-  <div class="hero-inner container">
-    <p class="eyebrow mono hero-eyebrow">CHOI JUNGWON · ANDROID ENGINEER</p>
-    <h1 class="hero-title" aria-label="차량이 보내는 신호를 앱이 이해하게 만듭니다.">
-      <span class="line">차량이 보내는 신호를 앱이</span>
-      <span class="line"><em>이해하게</em> 만듭니다.</span>
-    </h1>
-    <p class="hero-sub">2022년부터 인포카 안드로이드.<br>
-    2인 안드로이드 팀에서 OBD2·블루투스 통신 파싱부터 결제·광고·안드로이드 오토까지 맡고 있습니다.</p>
-    <div class="hero-stats" role="list">
-      <div role="listitem"><strong class="mono" id="expYears">4<span class="u">년</span></strong><small>안드로이드 실무 · 2022.08~</small></div>
-      <div role="listitem"><strong class="mono">22<span class="u">개</span></strong><small>지원 로케일 · B2C/B2B 2개 앱</small></div>
-      <div role="listitem"><strong class="mono">4<span class="u">개</span></strong><small>주요 프로젝트</small></div>
+<!-- ============ 히어로 ============ -->
+<section id="top" class="hero">
+  <div class="wrap wide">
+    <div data-rv style="max-width:900px;">
+      <div class="tag">안드로이드 엔지니어</div>
+      <h1>차량과 코드를<br>잇는 <span id="heroYear">4</span>년.</h1>
+      <p>OBD2 스캐너로 차 상태를 읽는 1,000만 다운로드 앱 인포카의 Android를 맡고 있습니다. 기능 개발과 운영, 오래된 Java 코드의 최신화, Kotlin Multiplatform 기반 신규 전기차 앱까지 다뤘습니다.</p>
+      <div class="cta">
+        <a class="btn" href="#work">프로젝트 보기</a>
+        <a class="tlink" href="#contact">연락처 ›</a>
+      </div>
     </div>
-  </div>
-  <a class="scroll-cue mono" href="#intro" aria-label="SCROLL — 아래로 스크롤">SCROLL<span class="cue-line"></span></a>
-</header>
-
-<main>
-
-<!-- ============ INTRO ============ -->
-<section id="intro" class="section">
-  <div class="container">
-    <p class="eyebrow mono rv">INTRO</p>
-    <h2 class="rv">인포카는 OBD2 스캐너로 차량 상태를 읽는 진단 앱으로, 누적 1,000만 다운로드에 22개 로케일을 지원합니다.
-    저는 이 앱의 안드로이드를 맡아 블루투스 통신 레이어부터 결제·광고·안드로이드 오토까지 다룹니다.</h2>
-
-    <dl class="facts rv">
-      <div class="fact">
-        <dt class="tile-label mono">소속 · 직책</dt>
-        <dd><strong>(주) 인포카 · 전임 연구원</strong><span class="tile-sub">infoCar Inc. · 주임 → 전임</span></dd>
-      </div>
-      <div class="fact">
-        <dt class="tile-label mono">기간</dt>
-        <dd><strong id="expYears2">4년</strong><span class="tile-sub">2022.08 — 재직중</span></dd>
-      </div>
-      <div class="fact">
-        <dt class="tile-label mono">서비스</dt>
-        <dd><strong>B2C · B2B</strong><span class="tile-sub">인포카 · 인포카 비즈</span></dd>
-      </div>
-      <div class="fact">
-        <dt class="tile-label mono">주 도메인</dt>
-        <dd><strong>OBD2 · 블루투스</strong><span class="tile-sub">안드로이드 오토 · 광고</span></dd>
-      </div>
-      <div class="fact">
-        <dt class="tile-label mono">학력</dt>
-        <dd><strong>신한대학교</strong><span class="tile-sub">컴퓨터공학과 졸업</span></dd>
-      </div>
-    </dl>
-
-    <div class="cap-grid rv">
-      <div class="cap"><span class="mono acc">통신 레이어</span><p>ELM327 블루투스 연결·재연결, OBD2/UDS 응답 파싱, PID 스케줄링.</p></div>
-      <div class="cap"><span class="mono acc">레거시 현대화</span><p>Java MVC를 Kotlin·MVVM+Hilt로 화면 단위 이관. 진단 탭·메인 메뉴는 Compose로.</p></div>
-      <div class="cap"><span class="mono acc">AI 워크플로우</span><p>사내 위키·앱 코드를 함께 참조시켜 CS 원인 분석과 코드 감사를 자동화.</p></div>
-      <div class="cap"><span class="mono acc">운영·유지보수</span><p>Crashlytics 상위 이슈 triage, Play 정책 대응(targetSdk·오토 심사), 고객 로그 분석.</p></div>
-      <div class="cap"><span class="mono acc">협업·소통</span><p>PM·디자이너·iOS와 스크럼. 기술 제약 공유·조율.</p></div>
+    <div class="stats" data-rv>
+      <div><b id="exp1">4년 5개월</b><span>안드로이드 실무 경력 · 2022.08~</span></div>
+      <div><b>3개</b><span>담당 앱 · 인포카 · 인포카 비즈 · 인포카 EV</span></div>
+      <div><b>2명</b><span>Android 팀 · iOS · 서버 · 기획 · 디자인과 협업</span></div>
     </div>
   </div>
 </section>
 
-<!-- ============ CAREER ============ -->
-<section id="career" class="section section-alt">
-  <div class="container">
-    <p class="eyebrow mono rv">CAREER</p>
-    <h2 class="rv">한 회사, 한 서비스.<br>차계부 화면에서 통신 레이어까지.</h2>
-    <p class="lead rv">2022.08 입사. 정비·세차 입력 화면 하나로 시작해 지금은 OBD2 통신 파싱·결제·광고·안드로이드 오토를 맡고 있습니다.
-    2인 안드로이드 팀에서 누적 5,886커밋, 2023년 이후 매년 1,100건 이상.</p>
-
-    <div class="timeline" id="timeline">
-      <div class="tl-spine" aria-hidden="true"><span class="tl-fill"></span></div>
-
-      <article class="tl-item rv is-now">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono acc">2026.07 — 현재 · 운영 중</span>
-        <h3>CS 자동화 칸반보드 (cs-kanban)</h3>
-        <p>하이웍스 크롤링 · Claude 헤드리스 AI 분석 · 답변초안 생성·원클릭 발송. 사내 서버 상시 운영, 팀 공용 도입.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2026.01 — 현재 · 진행 중</span>
-        <h3>레거시 현대화 (MVC → Kotlin)</h3>
-        <p>동작하는 레거시는 보존하고, 신규·수정 기능부터 Kotlin·MVVM 구조로 점진 전환.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2025.09 — 2025.12</span>
-        <h3>프리셋 대시보드 (OBD 차량 데이터)</h3>
-        <p>B2B 기능을 B2C에 이식 · 5종 엔진 × 4종 대시보드 · 설정 자동 복구 + 데이터 마이그레이션.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2025.03 — 2025.05</span>
-        <h3>광고 미디에이션 전환</h3>
-        <p>단일 AdMob → 5개 네트워크 워터폴 미디에이션 · Remote Config로 스토어 재배포 없이 광고 정책 제어 (미디에이션은 2025.12 철수).</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2024.10 — 2025.02</span>
-        <h3>안드로이드 오토 플랫폼 확장</h3>
-        <p>Car App Library 신규 개발 · 앱-오토 화면 동기화 · 앱 종료 후 단독 동작 · 상태별 안내 화면.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2024.06 — 2024.08</span>
-        <h3>본앱 사용성 리뉴얼</h3>
-        <p>차량 등록 방식 리뉴얼 · 다국어 UX 통일 · 주유소·세차장·주차장 검색 · 영수증 API 리팩토링.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2023.07 — 2023.10</span>
-        <h3>앱 핵심 기능 운영</h3>
-        <p>블루투스 통신 · 푸시 · 알림 센터 · 정비 항목 UX/UI 2차 개발 · 차계부+정비 내부 테스트.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2022.10 — 2023.06</span>
-        <h3>차계부 시스템 DB 리뉴얼</h3>
-        <p>단일 테이블 → 정규화 다중 테이블 · 데이터 손실 없이 마이그레이션 · 구글 맵 위치 기반 · 다단위 글로벌.</p>
-      </article>
-      <article class="tl-item rv">
-        <span class="tl-dot"></span>
-        <span class="tl-date mono">2022.08 — 2022.09 · 입사</span>
-        <h3>터미널 프로그램 · OBD 통신 기초</h3>
-        <p>블루투스 connection · 소켓 통신 · UI · 로그 저장. OBD 통신 기초 학습기.</p>
-      </article>
+<!-- ============ 소개 ============ -->
+<section id="intro" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>소개 · INTRO</div>
+    <h2 class="h2" data-rv>운영 중인 앱을 고치면서, 새 앱의 구조를 같이 잡는 개발자.</h2>
+    <p class="lead" data-rv>한 서비스에서 4년 동안 맡는 범위를 넓혀 왔습니다. 차량 통신 데이터를 화면으로 옮기는 일에서 시작해, 지금은 빌드 설정과 정책 대응, 크래시 원인 분석, 신규 앱의 모듈 구조까지 다룹니다. 작업 대부분을 AI 에이전트와 함께 진행하고, 병합 여부와 실기기 확인은 직접 판단합니다.</p>
+    <div class="facts" data-rv>
+      <div><div class="k">소속</div><div class="v">(주) 인포카</div><div class="s">infoCar Inc.</div></div>
+      <div><div class="k">직책</div><div class="v">전임 연구원</div><div class="s">주임 → 전임</div></div>
+      <div><div class="k">기간</div><div class="v" id="exp2">4년 5개월</div><div class="s">2022.08 — 재직 중</div></div>
+      <div><div class="k">서비스</div><div class="v">B2C · B2B · 신규 EV</div><div class="s">인포카 · 인포카 비즈 · 인포카 EV</div></div>
+      <div><div class="k">도메인</div><div class="v">OBD2 · 블루투스</div><div class="s">차량 진단 · 주행 기록 · Android Auto</div></div>
+      <div><div class="k">학력</div><div class="v">신한대학교</div><div class="s">컴퓨터공학과 졸업</div></div>
+    </div>
+    <div class="grid g5 mt16" data-rv>
+      <div class="card" style="padding:22px;"><div class="no">01</div><div class="t">기능 개발</div><div class="d">진단 · 대시보드 · 주행 기록 · 결제 · 알림. Compose + Orbit MVI로 새 화면을 만듭니다.</div></div>
+      <div class="card" style="padding:22px;"><div class="no">02</div><div class="t">레거시 최신화</div><div class="d">Java · XML 코드를 유지한 채 targetSdk 36, AGP 9, R8, Billing 9까지 올렸습니다.</div></div>
+      <div class="card" style="padding:22px;"><div class="no">03</div><div class="t">신규 앱 구조</div><div class="d">KMP로 로직을 공유하고 화면은 OS별로 만드는 전기차 앱의 Android를 맡았습니다.</div></div>
+      <div class="card" style="padding:22px;"><div class="no">04</div><div class="t">운영 · 안정화</div><div class="d">Crashlytics · Play Console 지표를 보고 원인을 찾아 고치고, 정책 기한에 대응합니다.</div></div>
+      <div class="card" style="padding:22px;"><div class="no">05</div><div class="t">AI 에이전트 활용</div><div class="d">병렬 세션 · 절차화 · 교차 검증으로 일하고, CS 1차 분석을 자동화하는 사내 도구를 만들어 운영합니다.</div></div>
     </div>
   </div>
 </section>
 
-<!-- ============ STACK ============ -->
-<section id="stack" class="section">
-  <div class="container">
-    <p class="eyebrow mono rv">STACK</p>
-    <h2 class="rv">현업 4년의 도구들.</h2>
-    <p class="lead rv">직접 다뤄온 언어·아키텍처·도구. <span class="acc">초록 칩</span>은 주력 기술입니다.</p>
+<!-- ============ 경력 ============ -->
+<section id="career" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>경력 · CAREER</div>
+    <h2 class="h2" data-rv>한 회사, 한 도메인.</h2>
+    <p class="sub" data-rv>2022.08부터 인포카 Android에서 맡는 범위를 넓혀 왔습니다. 기간은 저장소의 본인 커밋 기준입니다.</p>
+    <div class="tl">
+      <div class="it now" data-rv><div class="when">2026.10 — 현재 · 개발 중</div><div class="what">인포카 EV 신규 앱 (Kotlin Multiplatform)</div><div class="desc">전기차 전용 새 앱의 Android 담당. 로직은 KMP로 공유하고 화면은 Compose · UIKit · 일부 React Native로 구성.</div></div>
+      <div class="it" data-rv><div class="when">2026.11 — 2026.12</div><div class="what">플로팅 오버레이 재설계 · 비즈 주차 위치 · 스플래시 광고</div><div class="desc">주행 세션 서비스와 창 관리 분리, 차량 블루투스 연동 자동 주행, 배차 종료 시 주차 위치 등록, 미리 받아 두는 스플래시 광고.</div></div>
+      <div class="it" data-rv><div class="when">2026.08 — 현재 · 운영 중</div><div class="what">CS 문의 자동화 칸반보드 (사내 도구)</div><div class="desc">메일 수집 → AI 원인 분석 → 답변 초안 → 발송을 한 보드에서. 아이디어부터 구조 설계 · 구현 · 사내 서버 배포 · 운영까지 맡았습니다.</div></div>
+      <div class="it" data-rv><div class="when">2026.01 — 2026.12</div><div class="what">레거시 최신화 · 안정화</div><div class="desc">targetSdk 36 · AGP 9.4 · Kotlin 2.3 · R8 · Play Billing 9 · 강제 edge-to-edge 대응, 크래시 · 멈춤 원인 수정.</div></div>
+      <div class="it" data-rv><div class="when">2026.05 — 2026.10</div><div class="what">AI 진단 · 자동 진단 · 진단 결과 보고서</div><div class="desc">고장 코드 AI 분석(SSE 스트리밍), 스캐너 연결 시 하루 한 번 자동 진단, 제조사 데이터 진단 결과 PDF 발급.</div></div>
+      <div class="it" data-rv><div class="when">2026.02 — 2026.08</div><div class="what">인포카 비즈 알림 센터</div><div class="desc">Compose + Orbit MVI, 페이징 중에도 유지되는 전체 선택, 태블릿 목록 · 상세 2단 화면.</div></div>
+      <div class="it" data-rv><div class="when">2025.09 — 2025.12</div><div class="what">OBD 대시보드 · Compose 도입</div><div class="desc">제조사 ECU 데이터를 주행 · 타이어 · 배터리 · 보조 배터리 페이지로 구성, 설정 화면부터 Compose 적용.</div></div>
+      <div class="it" data-rv><div class="when">2024.08 — 2025.08</div><div class="what">광고 수익화 · 비즈 배차 관리</div><div class="desc">AdMob 미디에이션과 원격 제어(이후 AdMob 단일로 정리), 배차 신청 · 이력 화면을 Kotlin · Flow · Repository로 개발.</div></div>
+      <div class="it" data-rv><div class="when">2024.10 — 2025.02</div><div class="what">Android Auto 지원 · 차량 진단 화면 리뉴얼</div><div class="desc">Car App Library로 차 화면 추가, 앱 종료 후에도 단독 동작. 진단 메뉴 · 결과 화면 재구성.</div></div>
+      <div class="it" data-rv><div class="when">2023.10 — 2024.08</div><div class="what">비즈 지출 관리 · 실시간 관제 · 주요 화면 리뉴얼</div><div class="desc">지출 등록 · 승인, WebSocket 관제, 오버레이 · 설정 · 내 차 등록 화면 리뉴얼.</div></div>
+      <div class="it" data-rv><div class="when">2022.10 — 2023.10</div><div class="what">차계부 리뉴얼 · 소모품 관리</div><div class="desc">단일 테이블을 정규화된 여러 테이블로 재설계하고 기존 사용자 데이터를 새 스키마로 이전.</div></div>
+      <div class="it" data-rv><div class="when">2022.08 · 입사</div><div class="what">블루투스 OBD 통신 기초</div><div class="desc">블루투스 연결 · 소켓 통신 · 로그 저장을 다루는 터미널 프로그램으로 OBD 통신을 익혔습니다.</div></div>
+    </div>
+  </div>
+</section>
 
-    <div class="stack-grid rv">
-      <div class="card">
-        <h3>언어 · 아키텍처</h3>
-        <p class="card-sub">신규는 Kotlin, 레거시 Java 병존 · Hilt 생성자 주입</p>
-        <div class="chips">
-          <span class="chip chip-acc">Kotlin</span><span class="chip">Java</span>
-          <span class="chip chip-acc">Hilt</span><span class="chip chip-acc">MVVM</span>
-          <span class="chip chip-acc">Orbit MVI</span><span class="chip chip-acc">Coroutines / Flow</span>
-          <span class="chip">RxJava3</span><span class="chip">레포지토리 패턴</span>
-          <span class="chip">KSP</span>
+<!-- ============ 기술 ============ -->
+<section id="skills" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>기술 · STACK</div>
+    <h2 class="h2" data-rv>실제로 쓰고 있는 기술.</h2>
+    <p class="sub" data-rv>담당 기능을 개발하고 검증하는 데 쓴 것만 적었습니다. <span style="color:var(--blue);font-weight:600;">파란 칩</span>은 주력 기술입니다.</p>
+    <div class="grid g2 mt48" data-rv>
+      <div class="card"><div class="stack-h">언어 · 구조</div><div class="stack-s">운영 앱은 Java 유지 + 신규 Kotlin, 새 앱은 KMP</div>
+        <div class="chips"><span class="chip on">Kotlin</span><span class="chip">Java</span><span class="chip on">Kotlin Multiplatform</span><span class="chip on">Coroutines / Flow</span><span class="chip on">Orbit MVI</span><span class="chip">MVVM</span><span class="chip on">Hilt</span><span class="chip">Metro DI</span><span class="chip">RxJava3</span></div></div>
+      <div class="card"><div class="stack-h">UI · 기기</div><div class="stack-s">폰 · 태블릿 · 차량 화면</div>
+        <div class="chips"><span class="chip on">Jetpack Compose</span><span class="chip">XML · DataBinding</span><span class="chip on">Navigation 3</span><span class="chip">Material 3 Adaptive</span><span class="chip on">Car App Library</span><span class="chip">Foreground Service</span><span class="chip">WindowManager 오버레이</span></div></div>
+      <div class="card"><div class="stack-h">데이터 · 통신</div><div class="stack-s">저장 · 서버 · 차량 통신</div>
+        <div class="chips"><span class="chip on">Room + SQLCipher</span><span class="chip">DataStore</span><span class="chip on">Retrofit · OkHttp(SSE)</span><span class="chip">WebSocket</span><span class="chip on">Bluetooth Classic · BLE</span><span class="chip on">OBD2 · ELM327</span><span class="chip">OpenAPI 클라이언트 생성</span></div></div>
+      <div class="card"><div class="stack-h">플랫폼 · 품질</div><div class="stack-s">배포 · 지표 · 검증</div>
+        <div class="chips"><span class="chip on">Firebase Crashlytics · Remote Config · FCM</span><span class="chip">Play Billing 9</span><span class="chip">AdMob · UMP</span><span class="chip on">R8</span><span class="chip">JUnit · MockK</span><span class="chip">Roborazzi</span><span class="chip">Konsist · detekt · ktlint</span><span class="chip">Baseline Profile · Perfetto</span><span class="chip">Maestro</span><span class="chip">GitHub Actions</span></div></div>
+    </div>
+    <div class="card mt16" data-rv><div class="stack-h">AI 도구</div><div class="stack-s">아래 「일하는 방식」에서 쓰는 방법을 설명합니다</div>
+      <div class="chips"><span class="chip on">Claude Code</span><span class="chip on">Codex (교차 리뷰)</span><span class="chip">Notion · Figma · Firebase MCP</span><span class="chip">브랜치별 git 워크트리</span><span class="chip">절차 문서(스킬)</span><span class="chip">사내 정책 위키</span></div></div>
+  </div>
+</section>
+
+<!-- ============ 일하는 방식 ============ -->
+<section id="approach" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>일하는 방식 · APPROACH</div>
+    <h2 class="h2" data-rv>에이전트 여러 개에 맡기고, 판단은 직접 합니다.</h2>
+    <p class="lead" data-rv>2026년 상반기에는 한 세션에서 요구사항 → 명세 → 구현 → 검증을 차례로 따라갔습니다. 지금은 브랜치마다 작업 폴더를 따로 열어 에이전트 세션을 나란히 돌리고, 반복되는 업무는 절차 문서로 묶어 두고, 결과는 다른 모델과 실기기로 다시 확인합니다.</p>
+
+    <div class="ba mt48" data-rv>
+      <div class="card flat"><div class="k">2026 상반기</div><div class="t">한 세션 · 4단계 순서</div><div class="d">기획서와 피그마를 연결해 읽히고, 요구사항 → 명세 → 구현 → 검증을 한 줄로 진행. 맥락은 세션이 끝나면 다시 설명해야 했습니다.</div></div>
+      <div class="arrow">→</div>
+      <div class="card blue"><div class="k">지금</div><div class="t">병렬 세션 · 절차 · 교차 검증</div><div class="d">브랜치별 워크트리에서 여러 세션이 동시에 작업. 규칙 · 기억 · 정책 위키가 맥락을 이어 주고, 구현하지 않은 쪽이 결과를 검증합니다.</div></div>
+    </div>
+
+    <div class="label" data-rv>기능 하나가 출시되기까지 · 에이전트가 하는 일과 직접 하는 일</div>
+    <div class="tbl" data-rv>
+      <div class="r c-who"><div>단계</div><div>에이전트</div><div>본인</div></div>
+      <div class="r c-who"><div class="h">설계</div><div>기획서 · 시안을 읽고 애매한 점을 뽑아 질문, 요구사항 · 설계서 초안 작성</div><div>애매한 점을 결정하고 기능 단위로 승인. 화면 동작 · 문구 · 정책은 에이전트가 정하지 않습니다.</div></div>
+      <div class="r c-who"><div class="h">구현</div><div>파일 영역이 겹치지 않게 나눠 병렬 구현. 하위 에이전트는 커밋하지 않고 빌드는 한 번에 확인</div><div>구조 규칙 정의, 구현 방향 결정, 변경 범위 확인</div></div>
+      <div class="r c-who"><div class="h">검증</div><div>다른 모델(Codex)이 변경분만 읽고 리뷰. 구현하지 않은 에이전트가 시안 · 설계서와 대조. 실기기를 adb로 조작해 화면 · 로그 확인</div><div>지적을 하나씩 판정. 확인하지 못한 항목은 「미검증」으로 남기고, 실차가 필요한 확인은 직접</div></div>
+      <div class="r c-who"><div class="h">출시 · 운영</div><div>Crashlytics · Play Console 지표 조회, 고객 로그 재생으로 통신 재현, 문의 원인 분석과 답변 초안</div><div>커밋 · 푸시 · 병합 · 배포 결정, 고객 답변 검토 후 발송</div></div>
+    </div>
+
+    <div class="label" data-rv>지금 쓰는 방식 네 가지</div>
+    <div class="grid g2" data-rv>
+      <div class="card"><div class="no">A · 맥락</div><div class="t">규칙 · 기억 · 정책 위키</div>
+        <ul class="list"><li>프로젝트 규칙 문서와 영역별 참고 문서(통신 · 결제 · 광고 정책 등)를 저장소에 둡니다.</li><li>세션에서 받은 교정과 확정 사항을 기록해 다음 작업 때 불러와, 같은 지적이 반복되지 않게 합니다.</li><li>제품 정책은 사내 위키(공통 / iOS / Android 3단 구조)를 먼저 조회합니다. 위키와 코드가 다르면 코드를 따르고 위키를 고칩니다.</li></ul></div>
+      <div class="card"><div class="no">B · 병렬</div><div class="t">브랜치별 워크트리와 작업 분배</div>
+        <ul class="list"><li>브랜치마다 작업 폴더를 따로 열어, 기능 개발 · 버그 수정 · 조사를 서로 다른 세션에서 동시에 진행합니다.</li><li>큰 작업은 패키지나 파일 영역 단위로 나눠 여러 에이전트에 맡기고 결과를 한곳에서 합칩니다.</li><li>맡기기 전에 애매한 요구사항을 먼저 확정해 지시서에 넣습니다.</li></ul></div>
+      <div class="card"><div class="no">C · 절차화</div><div class="t">반복 업무는 절차 문서(스킬)로</div>
+        <div class="chips"><span class="chip">기획서 → 요구사항 · 설계서</span><span class="chip">피그마 스펙 적용 · 대조</span><span class="chip">서버 API 스펙 동기화</span><span class="chip">21개 언어 번역 시트</span><span class="chip">버전 문서 · 출시 노트</span><span class="chip">버그 카드 추적</span><span class="chip">QA 체크리스트 점검</span><span class="chip">CS 원인 조사 · 답변 초안</span><span class="chip">사내 공지 초안</span><span class="chip">일일 · 주간 · 월간 보고</span></div>
+        <div class="d">인포카 저장소에 10종을 두었고, 보고용은 개인 설정에 따로 있습니다. 신규 Kotlin · Compose 코드용 Android 표준 문서도 별도 저장소로 정리했습니다.</div></div>
+      <div class="card"><div class="no">D · 자동화</div><div class="t">사람이 안 해도 되는 연결</div>
+        <ul class="list"><li>서버 OpenAPI 스펙이 바뀌면 봇 브랜치가 올라오고, 컴파일 확인을 통과하면 develop에 자동 병합됩니다. 스펙 외 변경이나 충돌이 있으면 멈춥니다.</li><li>수정 커밋에 버그 카드 링크를 붙이면 develop 반영 때 「수정」, master 반영 때 「배포」로 카드가 옮겨집니다.</li><li>develop · master 푸시마다 빌드 · 단위 테스트 · 린트를 돌리고 결과를 슬랙에 알립니다.</li></ul></div>
+    </div>
+
+    <div class="label" data-rv>검증 · AI가 작성한 코드는 이 순서를 거친 뒤 병합합니다</div>
+    <div class="steps s5" data-rv>
+      <div><div class="n">01</div><div class="t">자동 시험</div><div class="d">단위 시험 · 스크린샷 비교<br>구조 규칙 검사</div></div>
+      <div><div class="n">02</div><div class="t">다른 모델 리뷰</div><div class="d">설명 없이 변경분만 전달<br>지적은 직접 판정</div></div>
+      <div><div class="n">03</div><div class="t">분리된 검증</div><div class="d">구현하지 않은 에이전트가<br>시안 · 설계서와 대조</div></div>
+      <div><div class="n">04</div><div class="t">실기기 · 릴리즈 빌드</div><div class="d">OBD 통신은 고객 로그<br>재생으로 재현</div></div>
+      <div><div class="n">05</div><div class="t">확인 단계 표기</div><div class="d">계획만 함 · 코드 작성함<br>확인함(무엇으로)</div></div>
+    </div>
+
+    <div class="label" data-rv>AI 판단을 바로잡고 기준으로 남긴 사례</div>
+    <div class="tbl" data-rv>
+      <div class="r c-fix"><div>AI의 판단</div><div>실제</div><div>바꾼 기준</div></div>
+      <div class="r c-fix"><div>「안 쓰는 R8 keep 규칙이라 삭제해도 안전」</div><div class="m">릴리즈 빌드의 주행 기록 복구에서 클래스 초기화 실패를 실기기로 재현</div><div>keep 규칙은 실행 증거가 있을 때만 제거. 정적 분석만으로 안전하다고 보고하지 않음</div></div>
+      <div class="r c-fix"><div>「작은 디자인 차이는 오차」</div><div class="m">임계값으로 걸러 그림자 · 모서리 반경 변경을 놓침</div><div>차이는 전부 수집해 보고하고 영향도는 사람이 판단</div></div>
+      <div class="r c-fix"><div>「리뷰 결과 문제 없음」</div><div class="m">구현 의도를 설명해 준 리뷰는 통과, 변경분만 준 리뷰는 유효 지적 4건</div><div>교차 리뷰에는 설명을 붙이지 않고 변경분만 전달</div></div>
+      <div class="r c-fix"><div>「이 동작은 버그」</div><div class="m">국가별 제공 정책대로 동작하던 것을 버그로 분류</div><div>버그로 올리기 전에 정책 위키 · iOS 동작 · 실제 데이터로 먼저 반증</div></div>
+      <div class="r c-fix"><div>「기계적으로 일괄 치환 가능」</div><div class="m">호출처를 분석하니 일부만 가능</div><div>큰 전환은 중간에 멈춰도 앱이 정상 동작하는 단계로 나눠 진행</div></div>
+    </div>
+    <div class="note mt24" data-rv><b>직접 쥐고 있는 것</b> · 요구사항과 정책 결정, 기능 단위 승인, 커밋 · 병합 · 배포, 실차 확인, 고객에게 나가는 답변. 검증할 수 없는 수정은 넣지 않고 보류합니다. 커밋에는 AI 공동 작성 표기를 남깁니다.</div>
+  </div>
+</section>
+
+<!-- ============ 프로젝트 목록 ============ -->
+<section id="work" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>주요 프로젝트 · WORK</div>
+    <h2 class="h2" data-rv>주요 프로젝트 7개.</h2>
+    <p class="sub" data-rv>신규 앱 · 사내 도구 · 레거시 최신화 · 기능 개발. 무엇을 왜 만들었고, 어떤 선택지 중에 무엇을 골랐고, 어떻게 확인했는지 순서로 적었습니다.</p>
+    <div class="grid g2 work mt48" data-rv>
+      <a href="#p1"><div class="no">P.01 · 2026.10 — 개발 중</div><div class="t">인포카 EV 신규 앱</div><div class="d">KMP로 로직 공유, 화면은 Compose · UIKit · 일부 React Native.</div></a>
+      <a href="#p2" class="dk"><div class="no">P.02 · 2026.08 — 운영 중</div><div class="t">CS 문의 자동화 칸반보드</div><div class="d">메일 수집 → AI 분석 → 답변 초안 → 발송. 사내 도구.</div></a>
+      <a href="#p3"><div class="no">P.03 · 2026.01 — 12</div><div class="t">레거시 최신화 · 안정화</div><div class="d">targetSdk 36 · AGP 9.4 · R8 · Billing 9, 크래시 원인 수정.</div></a>
+      <a href="#p4"><div class="no">P.04 · 2026.05 — 10 · 출시</div><div class="t">AI 진단 · 자동 진단</div><div class="d">SSE 스트리밍 화면, 기존 Java 진단 엔진 재사용.</div></a>
+      <a href="#p5"><div class="no">P.05 · 2026.11</div><div class="t">플로팅 오버레이 재설계</div><div class="d">주행 세션 서비스 · 표시 판정 · 창 관리 분리, Android 15 대응.</div></a>
+      <a href="#p6"><div class="no">P.06 · 2024.10 — 2025.02 · 심사 대응 2026</div><div class="t">Android Auto 지원</div><div class="d">Car App Library, 앱 종료 후 단독 동작, 심사 반려 3회 대응.</div></a>
+      <a href="#p7"><div class="no">P.07 · 2025.09 — 12</div><div class="t">OBD 대시보드</div><div class="d">제조사 ECU 데이터를 엔진 타입 5종 · 페이지 4종으로.</div></a>
+      <a href="#more"><div class="no">그 밖 · 2022 — 2026</div><div class="t">보고서 · 알림 센터 · 주차 위치 · 광고 · 차계부</div><div class="d">같은 기간에 맡은 다른 기능들.</div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ P.01 EV ============ -->
+<section id="p1" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.01 · 인포카 EV 신규 앱 · 2026.10 — 개발 중 (출시 전)</div>
+    <div class="split" style="margin-top:18px;">
+      <div data-rv>
+        <h2 class="h2 sm" style="margin-top:0;">로직은 한 벌, 화면은 플랫폼마다.</h2>
+        <p class="lead" style="margin-top:20px;">Android · iOS를 동시에 만드는 전기차 전용 앱에서 Android를 맡았습니다. 기존 인포카는 두 플랫폼을 각각 구현해 같은 기능도 동작이 달랐고, 정책이 바뀔 때마다 양쪽을 따로 맞춰야 했습니다. 그래서 규칙 · 데이터 · OBD 통신은 Kotlin Multiplatform으로 한 벌만 두기로 했습니다.</p>
+        <div class="nums">
+          <div><b>20개</b><span>모듈 · KMP 18개</span></div>
+          <div><b>635장</b><span>기준 스크린샷 비교</span></div>
+          <div><b>12개</b><span>Maestro 화면 흐름</span></div>
         </div>
       </div>
-      <div class="card">
-        <h3>UI · 디바이스</h3>
-        <p class="card-sub">XML에서 Compose로 화면 단위 이관 · 폰과 오토 동시 지원</p>
-        <div class="chips">
-          <span class="chip chip-acc">Jetpack Compose</span><span class="chip">XML 레이아웃</span>
-          <span class="chip chip-acc">Car App Library</span><span class="chip">Jetpack Navigation</span>
-          <span class="chip">게이지·차트 UI</span><span class="chip">머티리얼 3</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>데이터 · 통신</h3>
-        <p class="card-sub">암호화 로컬 DB · 인터셉터 기반 통신 · 원격 제어</p>
-        <div class="chips">
-          <span class="chip chip-acc">Room + SQLCipher</span><span class="chip">DataStore</span>
-          <span class="chip">SharedPreferences</span><span class="chip chip-acc">Retrofit / OkHttp</span>
-          <span class="chip chip-acc">Firebase (RC · FCM · Crashlytics)</span><span class="chip chip-acc">WorkManager</span>
-          <span class="chip">Play Billing</span><span class="chip chip-acc">OBD2 / UDS</span>
-          <span class="chip">StateFlow</span><span class="chip">LiveData</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>AI 활용 · 협업</h3>
-        <p class="card-sub">코드 생성보다 원인 분석·감사에 붙여 씀</p>
-        <div class="chips">
-          <span class="chip chip-acc">Claude Code</span>
-          <span class="chip">Git</span><span class="chip">슬랙</span>
-          <span class="chip">노션 · 피그마</span><span class="chip">스크럼</span>
-        </div>
-      </div>
+      <div class="phone" data-rv><div class="f"><img class="tall" src="img/ev-dashboard.jpg" alt="인포카 EV 대시보드 화면"></div></div>
     </div>
 
-    <div class="banner rv">
-      <div class="banner-head"><h3>광고 · 미디에이션</h3><span class="mono">PROJECT 03 · 5개 네트워크 워터폴 구축·운영 후 2025.12 철수 · 현재는 AdMob 단일 + 원격 제어</span></div>
-      <div class="chips">
-        <span class="chip chip-acc">AdMob</span><span class="chip chip-acc">UMP (GDPR/CCPA)</span>
-        <span class="chip chip-past">AppLovin</span><span class="chip chip-past">ironSource</span>
-        <span class="chip chip-past">Mintegral</span><span class="chip chip-past">Pangle</span><span class="chip chip-past">Unity Ads</span>
+    <div class="label" data-rv>구조 결정 · 화면까지 공유하는 방식을 먼저 써 보고 제외했습니다</div>
+    <div class="tbl" data-rv>
+      <div class="r c-opt"><div>선택지</div><div>장점 / 걸린 점</div><div>판정</div></div>
+      <div class="r c-opt"><div class="h">네이티브 두 벌</div><div class="m">OS별로 자연스러운 화면 / 플랫폼 간 동작 차이가 그대로 남음</div><div class="m">미채택</div></div>
+      <div class="r c-opt"><div class="h">KMP + Compose Multiplatform</div><div class="m">화면까지 한 벌 / 스와이프 · 화면 전환 · 권한 화면처럼 OS마다 기대하는 동작이 다름</div><div class="m">적용 후 제외</div></div>
+      <div class="r c-opt"><div class="h">KMP 로직 + 네이티브 화면</div><div>규칙 · 데이터 · OBD 통신 · ViewModel은 한 벌, 화면은 Compose · UIKit</div><div class="b">채택</div></div>
+      <div class="r c-opt"><div class="h">+ React Native</div><div>공지 · 충전소 · 월간 리포트처럼 두 앱이 똑같이 쓰는 화면만 한 벌로</div><div class="b">병행</div></div>
+    </div>
+    <p class="sub" style="font-size:14px;margin-top:12px;" data-rv>구조는 iOS 개발자와 협의해 결정했습니다(2026.10). 전환 계획과 완료 기준을 문서로 먼저 정의하고 단계별로 진행했습니다.</p>
+
+    <div class="label" data-rv>구조 · 화면은 공용 ViewModel의 상태만 그립니다</div>
+    <div class="layers" data-rv>
+      <div class="row">
+        <div class="card"><div class="k">Android · 담당</div><div class="t">Jetpack Compose</div><div class="d">Navigation 3 · 홈 위젯 · 알림</div></div>
+        <div class="card flat"><div class="k">iOS · iOS 개발자</div><div class="t">UIKit</div><div class="d">공용 상태를 콜백으로 구독</div></div>
+        <div class="card flat"><div class="k">두 OS 공통 화면</div><div class="t">React Native</div><div class="d">공지 · 충전소 · 월간 리포트</div></div>
       </div>
+      <div class="base"><div class="t">KMP 공용 코드 · Android와 iOS가 같은 코드를 씀</div><div class="d"><b style="color:var(--ink);font-weight:600;">feature 9</b> 홈 · 대시보드 · 진단 · 기록 · 설정 · 진입 · 주행거리 · 충전소 · 어시스턴트의 ViewModel · UI 상태 · 화면 문구 선택<br><b style="color:var(--ink);font-weight:600;">core 8</b> OBD 통신(BLE · ELM327) · 데이터 · 저장소 · 모델 · 디자인 시스템 · 시험 도구 · <b style="color:var(--ink);font-weight:600;">shared</b> DI 그래프(Metro) · 시작 진입 분기 · 딥링크 · RN 브리지</div></div>
+    </div>
+
+    <div class="grid g2 mt16" data-rv>
+      <div class="card"><div class="no">빌드가 지키는 규칙</div><div class="t">통과한 변경만 푸시됩니다</div>
+        <ul class="list"><li>문구 검사 → ktlint → detekt → 단위 시험 · 스크린샷 비교 → 빌드 · iOS 메타데이터 컴파일 순으로 돌고, 하나라도 실패하면 멈춥니다(pre-push 훅).</li><li>공용 코드에 Compose가 들어가지 않도록 구조 규칙 시험(Konsist)으로 고정했습니다.</li><li>React Native 패키지는 커밋 · 번들 해시 · 브리지 규격 버전을 빌드 전에 검사해, 하나라도 다르면 빌드가 실패합니다.</li></ul></div>
+      <div class="card"><div class="no">옮긴 방법</div><div class="t">에이전트 무인 반복 + 아침 검토</div>
+        <ul class="list"><li>모듈을 KMP로 옮기던 기간에는 백로그 맨 위 작업을 에이전트가 하나씩 집어, 위 검사를 통과하면 작업 하나를 커밋 하나로 남겼습니다.</li><li>두 번 실패하면 되돌리고 「막힘」으로 표시. 푸시와 기준 스크린샷 재기록은 금지했습니다.</li><li>아침에 요약을 검토하고 직접 병합했습니다. 전환 당시 기준 스크린샷 467장 비교를 모두 통과한 상태로 구조를 바꿨습니다.</li></ul></div>
+    </div>
+
+    <div class="label" data-rv>출시 전 품질 점검 · Galaxy S22+ 한 대, 릴리스 빌드 기준</div>
+    <div class="tbl" data-rv>
+      <div class="r c-ba"><div>항목</div><div>원인 / 조건</div><div>결과</div></div>
+      <div class="r c-ba"><div class="h">기록 탭 구간 전환 끊김</div><div class="m">Perfetto로 긴 본문 전체를 한 레이어로 매 프레임 다시 그리는 것을 확인, 항목 단위로 분리</div><div>프레임 p99 61ms → 40ms, 끊긴 프레임 26개 → 13개(전환 6회)</div></div>
+      <div class="r c-ba"><div class="h">Baseline Profile</div><div class="m">같은 릴리스 설치에서 컴파일 모드만 바꿔 비교</div><div>설정 열고 닫기 p99 53ms → 38ms, 탭 왕복 p99 37ms → 29ms</div></div>
+      <div class="r c-ba"><div class="h">React Native 화면 첫 진입</div><div class="m">엔진을 미리 준비하고 JS 오류가 앱을 끄지 않도록 격리</div><div>첫 표시 약 440ms → 90~106ms</div></div>
+    </div>
+
+    <div class="label" data-rv>화면 · 개발 빌드, 시뮬레이션 데이터</div>
+    <div class="phones" data-rv>
+      <div class="phone"><div class="f"><img class="tall" src="img/ev-home.jpg" alt="홈"></div><span>홈</span></div>
+      <div class="phone"><div class="f"><img class="tall" src="img/ev-power.jpg" alt="대시보드 전력"></div><span>대시보드 · 전력</span></div>
+      <div class="phone"><div class="f"><img class="tall" src="img/ev-diagnosis.jpg" alt="진단"></div><span>진단</span></div>
+      <div class="phone"><div class="f"><img class="tall" src="img/ev-record.jpg" alt="기록"></div><span>기록</span></div>
+    </div>
+    <div class="note mt24" data-rv><b>현재 단계</b> · 출시 전(0.1.0). 스캐너 검색 · 연결 · 차대번호 읽기는 실제 스캐너로 동작하고, 화면 데이터 대부분은 아직 시뮬레이션입니다. 12월에는 와이어프레임 2차와 디자인 시스템 v1.2를 전 화면에 반영했고, Android와 Swift에 같은 분기가 따로 생기지 않도록 화면 문구 선택 · 알림 · 위젯 판단 19곳을 공용 코드로 옮겼습니다.</div>
+  </div>
+</section>
+
+<!-- ============ P.02 CS ============ -->
+<section id="p2" class="sec dark">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.02 · CS 문의 자동화 칸반보드 · 사내 도구 · 2026.08 — 운영 중</div>
+    <h2 class="h2 sm" data-rv>출근 전에, CS 분석이 끝나 있도록.</h2>
+    <p class="lead" data-rv>매일 아침 개발자가 공용 메일함에서 문의를 확인하고, 로그 zip을 받아 대조하고, 필요하면 IDE를 열어 코드를 추적했습니다. 하루 2~3시간이 드는 일이었습니다. 이 과정을 수집부터 원인 분석 · 답변 초안 · 발송까지 이어지는 파이프라인으로 직접 설계하고 구축해 약 10~20분으로 줄였고, 팀 업무에 연결했습니다.</p>
+
+    <div class="tbl mt48" data-rv>
+      <div class="r c-ba"><div>단계</div><div>도입 전 · 수작업</div><div>도입 후 · 파이프라인</div></div>
+      <div class="r c-ba"><div class="h">문의 확인</div><div class="m">메일함을 직접 확인</div><div>20분 주기 자동 수집, 칸반 카드로 정리</div></div>
+      <div class="r c-ba"><div class="h">로그 분석</div><div class="m">zip을 받아 직접 대조</div><div>자동 압축 해제 · 파싱, 개인정보 마스킹</div></div>
+      <div class="r c-ba"><div class="h">원인 진단</div><div class="m">IDE를 열어 코드 추적</div><div>AI가 사내 정책 위키와 앱 코드(Android · iOS)를 교차 검증해 원인 후보 정리</div></div>
+      <div class="r c-ba"><div class="h">답변 작성</div><div class="m">처음부터 작성</div><div>근거를 인용한 한국어 초안과 품질 등급, 담당자는 검토 · 수정</div></div>
+      <div class="r c-ba"><div class="h">발송</div><div class="m">초안을 복사해 메일 서비스에서 발송</div><div>보드에서 바로 발송, 보내기 직전에 이미 답장됐는지 다시 확인</div></div>
+    </div>
+
+    <div class="label" data-rv>구조 · 문의 하나가 답변이 되기까지</div>
+    <div class="flow" data-rv>
+      <div class="card"><div class="no">1 · 수집</div><div class="t">공용 메일함 → 카드</div><div class="d">대화의 마지막 메시지가 고객이면 미답변으로 판단. 로그 zip을 풀어 OBD 연결 로그를 파싱하고 개인정보를 가린 뒤 분석에 전달.</div></div>
+      <div class="card"><div class="no">2 · 분석</div><div class="t">Claude Code 헤드리스</div><div class="d">문의 1건마다 에이전트를 실행해 위키와 앱 코드를 직접 읽게 함. 벡터 DB 없이 검색하고 근거는 페이지 단위로 인용.</div></div>
+      <div class="card"><div class="no">3 · 초안 · 발송</div><div class="t">담당자 검토 후 발송</div><div class="d">확인이 필요한 건은 카드 스레드로 묻고 슬랙과 양방향 연결. 이중 발송 방지.</div></div>
+      <div class="card"><div class="no">4 · 개선</div><div class="t">교정 노트 → 위키</div><div class="d">담당자가 초안을 고친 이유를 모아 위키 수정안을 만들고, 검증을 통과한 수정만 반영. 다음 분석부터 고친 위키를 근거로 사용.</div></div>
+    </div>
+
+    <div class="nums" data-rv>
+      <div><b>94.1%</b><span>초안 채택률 · 수정 후 발송 포함</span></div>
+      <div><b>65.1%</b><span>수정 없이 발송</span></div>
+      <div><b>102건</b><span>설계 결정 기록(ADR)</span></div>
+    </div>
+    <p class="sub" style="font-size:13px;margin-top:10px;color:rgba(255,255,255,.5);" data-rv>채택률은 등급이 매겨진 641건 기준입니다(2026.11 서버 집계).</p>
+
+    <div class="grid g2 mt48" data-rv>
+      <div class="card"><div class="no">담당 범위</div><div class="t">아이디어 · 구조 설계 · 구현 · 사내 서버 배포 · 운영</div>
+        <ul class="list"><li>수집 · 분석 · 삭제를 작업 슬롯 하나로 직렬화해, 상태 파일이 남아 배치가 멈추던 사고를 구조적으로 제거</li><li>벡터 DB 없이 사내 정책 위키를 검색하고, 문의 플랫폼에 맞는 앱 코드(Android · iOS)와 교차 검증해 근거를 페이지 단위로 인용</li><li>보내기 직전에 이미 답장됐는지 · 후속 문의가 왔는지 다시 확인해 이중 발송 방지, 카드 스레드와 슬랙 양방향 연동</li><li>담당자가 초안을 고친 이유를 교정 노트로 모아 위키 수정안을 만들고, 검증을 통과한 수정만 반영(실패 시 반영 전 상태로 복구)</li><li>첨부 로그의 제조사 데이터를 환산 · 시각화해 분석 입력에 연결</li><li>분석 · 초안 · 채점 세션별 비용 계측, 광고 · 반송 메일은 카드를 만들기 전에 제외해 분석 비용 절감</li><li>사내 서버에 상시 서비스로 배포(사내 VPN 안에서만 접근), 설계 결정은 ADR 문서로 기록</li></ul></div>
+      <div class="card"><div class="no">구성</div><div class="t">Next.js 14 · TypeScript · Playwright · Claude Code CLI</div>
+        <ul class="list"><li>보드와 카드는 DB 없이 JSON 파일에 저장, 지식 갱신은 위키 저장소 git pull</li><li>분석은 위키 폴더에서 에이전트를 읽기 전용으로 실행</li><li>사내 서버에서 상시 서비스로 동작, 사내 VPN 안에서만 접속</li><li>사내 정책 위키의 Android 내용을 코드와 대조해 직접 작성했고, 공통 / iOS / Android 3단 구조로 전환했습니다(2026.11)</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ HOW I WORK ============ -->
-<section id="how" class="section section-alt">
-  <div class="container">
-    <p class="eyebrow mono rv">HOW I WORK</p>
-    <h2 class="rv">AI는 코드 생성기가 아니라<br>분석·검증 도구로 씁니다.</h2>
-    <p class="lead rv">사내 위키의 제품 정책과 실제 앱 코드를 함께 참조시켜 원인을 좁히고,
-    결론은 추론으로 끝내지 않고 실기기 측정으로 확인합니다.</p>
-
-    <ol class="steps rv">
-      <li><span class="step-num mono">01</span><h3>근거 수집</h3><p>사내 위키 정책 + 앱 코드<br>추측 대신 출처 확인</p></li>
-      <li><span class="step-num mono">02</span><h3>재현</h3><p>고객 로그로 조건 특정<br>리플레이 테스트로 고정</p></li>
-      <li><span class="step-num mono">03</span><h3>구현</h3><p>AI 페어로 작성<br>기존 패턴·컨벤션 준수</p></li>
-      <li><span class="step-num mono">04</span><h3>측정</h3><p>실기기에서 확인<br>정적 분석 통과 ≠ 동작</p></li>
-    </ol>
-    <p class="steps-note rv mono">확인되지 않은 가정은 다음 단계로 넘기지 않습니다</p>
-
-    <div class="ctx-grid rv">
-      <div class="card"><span class="tile-label mono">지식 그물망</span><h3>옵시디언</h3><p>도메인 용어(OBD2·ECU)·아키텍처·코딩 규칙을 노트로 엮은 지식 그물망. 링크된 맥락을 AI가 근거로 참조.</p></div>
-      <div class="card"><span class="tile-label mono">기획 · 요구사항</span><h3>Notion MCP</h3><p>기획서·작업 맥락·우선순위를 AI가 직접 참조.</p></div>
-      <div class="card"><span class="tile-label mono">디자인</span><h3>Figma MCP</h3><p>디자인 화면·UI 스펙·치수·컴포넌트를 AI가 직접 참조.</p></div>
+<!-- ============ P.03 레거시 ============ -->
+<section id="p3" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.03 · 레거시 최신화 · 안정화 · 2026.01 — 12</div>
+    <h2 class="h2 sm" data-rv>오래 운영된 앱을 지금 기준에 맞게.</h2>
+    <p class="lead" data-rv>Java · XML 중심 코드와 이전 빌드 설정에 Google 정책 기한이 함께 걸려 있었습니다. 안정적으로 동작하는 Java 코드는 유지하고, 구글 공식 Android 가이드(AGP 9 업그레이드 · R8 분석 · 결제 라이브러리 업그레이드)를 기준으로 단계마다 앱이 정상 동작하도록 나눠 올렸습니다.</p>
+    <div class="grid g3 mt48" data-rv>
+      <div class="card"><div class="k">빌드 · SDK</div><div class="t">targetSdk 36 · AGP 9.4 · Kotlin 2.3</div><div class="d">KSP2 · Gradle 9.7, 16KB 페이지 기기 대응(SQLCipher 4.7.2).</div></div>
+      <div class="card"><div class="k">화면 정책</div><div class="t">강제 edge-to-edge</div><div class="d">호출부 155곳을 고치지 않고 테마 진입점 한 곳에서 대응. 뒤로 가기 예측 11개 화면.</div></div>
+      <div class="card"><div class="k">앱 최적화 · R8</div><div class="t">keep 클래스 13,655 → 4,722</div><div class="d">DEX 21.3 → 18.4MiB. Java의 리소스 ID switch 257곳 전환. 실행 증거 없는 keep은 유지.</div></div>
+      <div class="card"><div class="k">결제</div><div class="t">Play Billing 7 → 9</div><div class="d">Google 기한 내 전환. 6 ↔ 12개월 구독 전환 중 결제가 두 번 진행될 수 있는 경로 차단, 조회 실패 시 결제 진행 차단.</div></div>
+      <div class="card"><div class="k">UI</div><div class="t">XML → Compose 전환</div><div class="d">메인 메뉴 · 진단 바텀시트 · 설정 · 비즈 로그인. 새 화면은 Compose + Orbit MVI + Hilt 생성자 주입.</div></div>
+      <div class="card"><div class="k">서버 연동</div><div class="t">API 클라이언트 자동 생성</div><div class="d">서버 OpenAPI 스펙에서 Retrofit 코드 생성, 스펙 갱신은 컴파일 확인 후 봇이 자동 병합.</div></div>
     </div>
 
-    <div class="asis rv">
-      <div class="asis-card">
-        <span class="tile-label mono">기존 · AS-IS</span>
-        <h3>MVC (Java)</h3>
-        <p>화면 코드가 로직·데이터를 한꺼번에. 한 곳을 고치면 영향 범위 파악이 어렵고, 상태가 흩어져 테스트도 어려움.</p>
-      </div>
-      <span class="asis-arrow acc" aria-hidden="true">→</span>
-      <div class="asis-card asis-tobe">
-        <span class="tile-label mono">목표 · TO-BE</span>
-        <h3>Kotlin · MVVM</h3>
-        <p>화면은 상태만 그리고 로직·데이터는 분리. 상태 흐름이 한 방향으로 명확해 변경 영향이 잘 보임. 신규 화면은 MVVM으로 시작하고, 레거시와 만나는 지점은 어댑터로 잇습니다.</p>
-      </div>
+    <div class="label" data-rv>안정화 · 2026 하반기 네 개 버전에 걸쳐 크래시와 멈춤 원인을 정리했습니다</div>
+    <div class="grid g3" data-rv>
+      <div class="card blue"><div class="k">고친 문제</div><div class="big">134건</div><div class="d">비정상 종료 · 멈춤 56건 + 동작 오류 78건</div></div>
+      <div class="card"><div class="k">비정상 종료 발생률 · 28일 평균</div><div class="big">0.23% → 0.05%</div><div class="d">2.30.5(874) 기준 문제없이 쓴 사용자 99.98% (Crashlytics 7일)</div></div>
+      <div class="card"><div class="k">저장소 단위 시험</div><div class="big">282 → 655개</div><div class="d">2026.11 초 → 12월 말. 통신 · 주행 데이터 수정에는 재현 시험을 같이 남겼습니다.</div></div>
+    </div>
+    <div class="grid g2 mt16" data-rv>
+      <div class="card"><div class="no">사례 · 인포카 비즈 메모리 부족 크래시</div><div class="d" style="margin-top:10px;">Play Console이 경고한 비정상 종료의 94%가 메모리 부족 크래시 두 건이었습니다. 연비 기록을 저장할 때마다 설정 저장 대기열이 이전 데이터 사본을 붙잡는 구조가 원인이었고, 저장 간격(30초)과 기록 수 상한을 적용했습니다.</div></div>
+      <div class="card"><div class="no">그 밖에 고친 것</div>
+        <ul class="list"><li>프로세스 종료 후 화면 복원 중 생기던 NPE의 공통 원인을 찾아 한곳에서 방어</li><li>주행 기록을 임시 파일에 쓴 뒤 교체해 저장 중 종료 시 손상 방지, 복구는 일괄 조회 · 병렬 처리</li><li>광고 · DB · 메인 메뉴 · 주소 조회의 메인 스레드 멈춤 제거</li><li>255km/h 이상 속도값, GPS 속도가 저장값에 섞이던 문제 등 주행 데이터 정확도 수정</li></ul></div>
+    </div>
+    <div class="label" data-rv>버그 관리 흐름</div>
+    <div class="steps" data-rv>
+      <div><div class="n">01</div><div class="t">버그 발견</div><div class="d">버그마다 보드 카드 1장</div></div>
+      <div><div class="n">02</div><div class="t">수정 커밋</div><div class="d">커밋에 카드 링크를 붙임</div></div>
+      <div><div class="n">03</div><div class="t">develop 반영</div><div class="d">카드가 「수정」으로 자동 이동</div></div>
+      <div><div class="n">04</div><div class="t">master 반영</div><div class="d">카드가 「배포」로 자동 이동</div></div>
     </div>
   </div>
 </section>
 
-<!-- ============ WORK INDEX ============ -->
-<section id="work" class="section">
-  <div class="container">
-    <p class="eyebrow mono rv">WORK</p>
-    <h2 class="rv">최신순 4개.</h2>
-    <p class="lead rv">CS 자동화 · 차량 데이터 프리셋 · 광고 미디에이션 · 안드로이드 오토.</p>
-
-    <div class="work-grid rv">
-      <a href="#p1" class="work-card work-card-hero">
-        <span class="mono acc">P.01 · 2026.07 — 운영 중</span>
-        <h3>CS 자동화 칸반보드</h3>
-        <p>하이웍스 크롤링 → AI 분석 → 초안 → 발송까지 한 파이프라인.</p>
-      </a>
-      <a href="#p2" class="work-card">
-        <span class="mono">P.02 · 2025.09 — 12</span>
-        <h3>프리셋 대시보드 (OBD)</h3>
-        <p>B2B 기능의 B2C 이식 · 5종 엔진 × 4종 대시보드.</p>
-      </a>
-      <a href="#p3" class="work-card">
-        <span class="mono">P.03 · 2025.03 — 05</span>
-        <h3>광고 미디에이션 전환</h3>
-        <p>단일 AdMob → 5개 네트워크 워터폴 · Remote Config.</p>
-      </a>
-      <a href="#p4" class="work-card">
-        <span class="mono">P.04 · 2024.10 — 2025.02</span>
-        <h3>안드로이드 오토 확장</h3>
-        <p>Car App Library 신규 · 앱-오토 화면 동기화.</p>
-      </a>
+<!-- ============ P.04 AI 진단 ============ -->
+<section id="p4" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.04 · AI 진단 · 자동 진단 · 2026.05 — 10 · 출시</div>
+    <h2 class="h2 sm" data-rv>AI 분석이 오는 동안에도 화면이 비지 않게.</h2>
+    <p class="lead" data-rv>고장 코드 설명은 앱 DB(2,497개)의 고정 문장이라 한국어 · 영어만 지원했고 차종별 정보를 담기 어려웠습니다. 차량 정보에 맞춘 서버 AI 분석을 앱 언어로 보여 주는 기능의 Android 클라이언트를 개발했습니다.</p>
+    <div class="phones p3 mt48" data-rv>
+      <div class="phone"><div class="f lt"><img src="img/ai-result.jpg" alt="진단 결과"></div><span>진단 결과 · 기존 Java 화면에 진입점 추가</span></div>
+      <div class="phone"><div class="f lt"><img src="img/ai-summary.jpg" alt="종합 분석"></div><span>받는 중 · 위는 스켈레톤, 아래는 도착한 글</span></div>
+      <div class="phone"><div class="f lt"><img src="img/ai-code.jpg" alt="코드별 분석"></div><span>코드별 분석</span></div>
+    </div>
+    <div class="grid g2 mt48" data-rv>
+      <div class="card"><div class="no">AI 진단 · 설계</div><div class="t">기존 화면은 진입점만, 새 화면은 Compose + Orbit MVI</div>
+        <ul class="list"><li>서버 응답을 SSE 스트리밍으로 받아 도착한 부분부터 표시, 아직 오지 않은 칸은 스켈레톤 유지</li><li>Repository가 받는 순서를 결정: 앱 캐시 → 서버 스트리밍 → 서버 장애 시 앱에 든 고장 코드 DB</li><li>권한이 없는 사용자는 잠긴 화면만 보여 주고 API를 호출하지 않음</li><li>요구사항 · 설계서 · 진행 현황판을 쓰고 기능 단위(F1~F11)로 승인받아 구현</li></ul></div>
+      <div class="card"><div class="no">자동 진단 · 설계</div><div class="t">연결되면 자동으로 진단하고, 원래 화면으로</div>
+        <ul class="list"><li>스캐너가 연결되면 하루 한 번 별도 조작 없이 진단. 차량별 설정, 연결이 끊기면 상태 복구</li><li>진단 화면을 새 Activity로 위에 띄워, 끝나면 연결 순간의 화면과 스택으로 그대로 복귀</li><li>기존 진단 화면은 완료 시 메인 Activity로 형변환해 재사용할 수 없어, 새 컨트롤러가 진단 엔진 콜백만 받도록 설계. 기존 엔진(Java)과 통신 레이어는 수정하지 않음</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ P.01 ============ -->
-<section id="p1" class="section proj">
-  <div class="container">
-    <p class="eyebrow mono rv">P.01 · CS 자동화 칸반보드 · CS-KANBAN</p>
-    <h2 class="rv">출근 전에,<br>CS 분석이 끝나 있도록.</h2>
-    <p class="lead rv">매일 아침 개발자들이 하이웍스 공용 메일함을 열어 문의 확인 → 로그 zip 다운로드 → 대조 분석 →
-    필요하면 IDE로 코드 추적까지 반복했습니다. 이 수동 루틴 전체를 자동화하기 위해
-    수집부터 AI 진단·답변초안·발송까지 이어지는 파이프라인을 설계하고, 제가 맡은 범위를 구축해 팀 업무에 연결했습니다.</p>
-
-    <div class="table rv" role="table" aria-label="수동 루틴과 파이프라인 비교">
-      <div class="tr th" role="row"><span role="columnheader">단계</span><span role="columnheader">Before · 수동</span><span role="columnheader">After · 파이프라인</span><span role="columnheader">효과</span></div>
-      <div class="tr" role="row"><span role="cell">문의 확인</span><span role="cell" class="mut">메일함 수동 확인</span><span role="cell">20분 주기 자동 수집 · 칸반 카드화</span><span role="cell" class="acc mono">무인화</span></div>
-      <div class="tr" role="row"><span role="cell">로그 분석</span><span role="cell" class="mut">zip 수동 다운로드·대조</span><span role="cell">자동 해제·파싱 · 개인정보 마스킹</span><span role="cell" class="acc mono">자동</span></div>
-      <div class="tr" role="row"><span role="cell">원인 진단</span><span role="cell" class="mut">IDE 열어 코드 추적</span><span role="cell">AI가 사내 위키·앱 코드 교차검증</span><span role="cell" class="acc mono">자동</span></div>
-      <div class="tr" role="row"><span role="cell">답변 작성</span><span role="cell" class="mut">백지에서 작성</span><span role="cell">근거 인용된 한국어 초안 자동 생성</span><span role="cell" class="acc mono">검토만</span></div>
-      <div class="tr" role="row"><span role="cell">발송</span><span role="cell" class="mut">초안 복사 → 수동 발송</span><span role="cell">보드에서 원클릭 발송 · 이중 발송 방지</span><span role="cell" class="acc mono">원클릭</span></div>
+<!-- ============ P.05 오버레이 ============ -->
+<section id="p5" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.05 · 플로팅 오버레이 재설계 · 2026.11</div>
+    <h2 class="h2 sm" data-rv>주행 세션과 창을 따로 관리하도록.</h2>
+    <p class="lead" data-rv>주행 중 다른 앱 위에 주행 거리 · 시간 · 냉각수 온도를 띄우는 플로팅 창입니다. 시작 · 종료 조건과 창 표시가 한 서비스에 섞여 있어, Android 15 이상의 백그라운드 시작 제한에 걸리면 재시도 로직이 덧붙는 식으로 복잡해져 있었습니다.</p>
+    <div class="ba mt48" data-rv>
+      <div class="card flat"><div class="k">기존</div><div class="t">서비스 하나에 전부</div><div class="d">세션 시작 · 표시 판정 · 창 위치 · 권한 재시도가 한곳에. 조건이 늘 때마다 분기가 덧붙었습니다.</div></div>
+      <div class="arrow">→</div>
+      <div class="card blue"><div class="k">재설계</div><div class="t">세션 서비스 · 표시 판정 · 창 관리</div><div class="d">주행 세션은 Foreground Service가, 띄울지 말지는 순수 함수 하나가, 위치 · 드래그 · 회전은 창 호스트가 맡습니다.</div></div>
     </div>
-
-    <div class="diagram rv">
-      <p class="mono diagram-cap">시스템 아키텍처: 문의 수집부터 검토·발송까지</p>
-      <svg id="pipeline" viewBox="0 0 1160 448" role="img" aria-label="cs-kanban 파이프라인 — 하이웍스 메일함에서 자동 수집, AI 진단, 답변 초안, 담당자 검토를 거쳐 원클릭 발송이 메일함으로 돌아가는 닫힌 루프" style="width:100%; height:auto; display:block; font-family:inherit;">
-        <defs>
-          <marker id="csArrF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="rgba(20,24,31,.48)"/></marker>
-          <marker id="csArrB" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15793F"/></marker>
-        </defs>
-
-        <g class="dg" id="dg-zone">
-          <rect x="24" y="52" width="816" height="340" rx="16" fill="rgba(20,24,31,.025)" stroke="rgba(20,24,31,.20)" stroke-dasharray="6 5"/>
-          <text x="48" y="84" font-size="12" fill="#59616E" letter-spacing="1.5" font-weight="600">사내 서버 · 무인 동작 · 20분 주기</text>
-        </g>
-
-        <g class="dg" id="dg-a">
-          <rect x="52" y="104" width="172" height="132" rx="14" fill="#FFFFFF" stroke="rgba(20,24,31,.15)"/>
-          <text x="138" y="164" font-size="15.5" font-weight="600" fill="#14181F" text-anchor="middle">하이웍스 메일함</text>
-          <text x="138" y="188" font-size="12" fill="#59616E" text-anchor="middle">고객 문의 · 로그 zip</text>
-        </g>
-
-        <line class="dg" x1="224" y1="170" x2="246" y2="170" stroke="rgba(20,24,31,.48)" stroke-width="1.5" marker-end="url(#csArrF)"/>
-
-        <g class="dg" id="dg-b">
-          <rect x="252" y="104" width="172" height="132" rx="14" fill="#FFFFFF" stroke="rgba(20,24,31,.15)"/>
-          <text x="338" y="164" font-size="15.5" font-weight="600" fill="#14181F" text-anchor="middle">자동 수집</text>
-          <text x="338" y="188" font-size="12" fill="#59616E" text-anchor="middle">미답변 감지 · 로그 파싱</text>
-        </g>
-
-        <line class="dg" x1="424" y1="170" x2="446" y2="170" stroke="rgba(20,24,31,.48)" stroke-width="1.5" marker-end="url(#csArrF)"/>
-
-        <g class="dg" id="dg-c">
-          <rect x="452" y="104" width="172" height="132" rx="14" fill="rgba(61,220,132,.16)" stroke="#15793F" stroke-width="1.5"/>
-          <text x="538" y="164" font-size="15.5" font-weight="600" fill="#14181F" text-anchor="middle">AI 진단</text>
-          <text x="538" y="188" font-size="12" fill="#59616E" text-anchor="middle">Claude · 원인 분석</text>
-        </g>
-
-        <line class="dg" x1="624" y1="170" x2="644" y2="170" stroke="rgba(20,24,31,.48)" stroke-width="1.5" marker-end="url(#csArrF)"/>
-
-        <g class="dg" id="dg-d">
-          <rect x="648" y="104" width="172" height="132" rx="14" fill="#FFFFFF" stroke="rgba(20,24,31,.15)"/>
-          <text x="734" y="164" font-size="15.5" font-weight="600" fill="#14181F" text-anchor="middle">답변 초안</text>
-          <text x="734" y="188" font-size="12" fill="#59616E" text-anchor="middle">한국어 · 근거 인용</text>
-        </g>
-
-        <g class="dg" id="dg-know">
-          <line x1="467" y1="284" x2="514" y2="242" stroke="#15793F" stroke-width="1.5" marker-end="url(#csArrB)"/>
-          <line x1="662" y1="284" x2="560" y2="242" stroke="#15793F" stroke-width="1.5" marker-end="url(#csArrB)"/>
-          <text x="570" y="266" font-size="12" fill="#15793F" text-anchor="middle" font-weight="600">검색 · 교차검증</text>
-          <rect x="372" y="286" width="190" height="62" rx="12" fill="#FFFFFF" stroke="rgba(20,24,31,.15)"/>
-          <text x="467" y="312" font-size="13.5" font-weight="600" fill="#14181F" text-anchor="middle">사내 위키</text>
-          <text x="467" y="331" font-size="11.5" fill="#59616E" text-anchor="middle">CS 정책 · 진단 규칙</text>
-          <rect x="582" y="286" width="186" height="62" rx="12" fill="#FFFFFF" stroke="rgba(20,24,31,.15)"/>
-          <text x="675" y="312" font-size="13.5" font-weight="600" fill="#14181F" text-anchor="middle">앱 소스 코드</text>
-          <text x="675" y="331" font-size="11.5" fill="#59616E" text-anchor="middle">iOS·Android 동작 확인</text>
-        </g>
-
-        <g class="dg" id="dg-e">
-          <line x1="820" y1="170" x2="884" y2="170" stroke="rgba(20,24,31,.48)" stroke-width="1.5" marker-end="url(#csArrF)"/>
-          <text x="852" y="156" font-size="11.5" fill="#59616E" text-anchor="middle">초안 전달</text>
-          <rect x="888" y="104" width="220" height="132" rx="14" fill="#0f5132"/>
-          <text x="998" y="164" font-size="15.5" font-weight="600" fill="#ffffff" text-anchor="middle">담당자 (사람)</text>
-          <text x="998" y="188" font-size="12" fill="rgba(255,255,255,.85)" text-anchor="middle">검토 후 원클릭 발송</text>
-        </g>
-
-        <g class="dg" id="dg-loop">
-          <polyline points="998,236 998,414 138,414 138,242" fill="none" stroke="rgba(20,24,31,.48)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#csArrF)"/>
-          <text x="568" y="438" font-size="11.5" fill="#59616E" text-anchor="middle">원클릭 발송: 보드 서버가 하이웍스 API로 답장 발송 · 다음 수집이 S(우리 발신)로 감지해 카드 자동 완료</text>
-        </g>
-      </svg>
+    <div class="grid g3 mt16" data-rv>
+      <div class="card"><div class="no">표시 판정</div><div class="d" style="margin-top:10px;">권한 · 연결 · 화면 상태를 입력으로 받는 순수 함수 하나로 통합해 단위 시험으로 고정했습니다. 위치는 비율로 저장하고 회전 시 다시 배치합니다.</div></div>
+      <div class="card"><div class="no">Android 15 대응</div><div class="d" style="margin-top:10px;">백그라운드에서 세션을 시작할 수 없는 경우를 실기기에서 재현하고, 투명 창을 먼저 띄우는 방식으로 대응했습니다. 지웠다가 리뷰와 실기기 확인 후 되살린 결정입니다.</div></div>
+      <div class="card"><div class="no">자동 주행 조건 확장</div><div class="d" style="margin-top:10px;">차량 블루투스(여러 대) 연동으로 스캐너 없이도 주행 시작을 감지합니다. 권한 안내는 시스템 설정 화면으로 바로 이동합니다.</div></div>
     </div>
+    <p class="sub" style="font-size:14px;margin-top:16px;" data-rv>Kotlin · Foreground Service · WindowManager · Companion Device · Compose. 82개 파일 변경. develop 병합 뒤 실기기에서 전 경로를 다시 확인했습니다.</p>
+  </div>
+</section>
 
-    <div class="pillar-grid rv">
-      <div class="card"><span class="tile-label mono">01 · 수집</span><h3>메일함 자동 수집</h3><p>DOM 스크래핑 대신 응답 포맷을 분석해 API로 직접 수집. 대화 단위 시간순 판별로 미답변 문의를 가려냅니다. 개발자·고객문의·Biz 세 공용 메일함을 함 단위로 나눠 수집하고, 답장도 해당 함 명의로 나갑니다.</p></div>
-      <div class="card"><span class="tile-label mono">02 · 분석</span><h3>벡터 DB 없는 Agentic RAG</h3><p>직접 구축한 사내 위키(진단 규율·정책)를 Claude 헤드리스가 검색하고, 앱 코드 레포와 교차검증. 근거는 페이지 단위로 인용되고, 지식 갱신은 git pull이 전부입니다.</p></div>
-      <div class="card"><span class="tile-label mono">03 · 운영</span><h3>사내 서버 무인 가동</h3><p>테일넷 Ubuntu 서버에 systemd 상시 서비스로 배포. 수집→분석→초안이 무인으로 이어지고, 사람은 초안을 검토·수정해 발송합니다. 발송은 보드에서 고른 담당자의 하이웍스 계정 세션으로 나가고, 확인이 필요한 건은 카드별 스레드로 묻고 답합니다. 이 스레드를 슬랙 #cs 스레드와 양방향으로 잇는 브리지도 붙였습니다.</p></div>
-      <div class="card"><span class="tile-label mono">04 · 개선</span><h3>교정 노트로 위키 자가개선</h3><p>담당자가 AI 초안을 고쳐 보낼 때 남긴 이유를 학습 신호로 모읍니다. 보드에서 실행하면 서버가 위키 수정 브랜치를 만들고, 검증 게이트를 통과한 편집만 main에 자동 머지하고 분석용 저장소를 갱신해 이후 분석에 반영합니다.</p></div>
+<!-- ============ P.06 Android Auto ============ -->
+<section id="p6" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.06 · Android Auto 지원 · 2024.10 — 2025.02 개발 · 2026 심사 대응</div>
+    <h2 class="h2 sm" data-rv>앱을 꺼도, 차 화면은 계속.</h2>
+    <p class="lead" data-rv>기존 인포카 앱에 Car App Library 기반 Android Auto 화면을 추가했습니다. 운전 중 쓰는 화면이라 Google이 정한 템플릿 안에서만 구성할 수 있어, 폰의 그래픽 게이지는 옮기지 않고 권한 · 연결 · 구매 상황별 안내 화면 12종으로 대신했습니다.</p>
+    <div class="cars mt48" data-rv>
+      <div class="car"><img src="img/auto-main.jpg" alt="메인 목록"><span>메인 목록 · ListTemplate</span></div>
+      <div class="car"><img src="img/auto-dashboard.jpg" alt="표준 대시보드"><span>대시보드 실시간 값 · PaneTemplate</span></div>
+      <div class="car"><img src="img/auto-connect.jpg" alt="연결"><span>연결 · 스캐너와 ECU 상태</span></div>
     </div>
-
-    <div class="why rv">
-      <span class="tile-label mono">WHY</span>
-      <h3>앱 코드 밖의 문제도 제가 풉니다.</h3>
-      <p>CS 문의를 확인하느라 개발자 시간이 매일 새어나간다는 걸 문제로 정의하고, 수집 크롤러 ·
-      AI 분석 파이프라인 · 사내 서버 운영까지 직접 붙였습니다. 팀 공용 저장소라 혼자 만든 것은 아니고,
-      잡 동시성 구조 재설계와 전수 감사 · 서버 배포를 맡았습니다. 설계 결정은 ADR 문서 54건으로 기록돼 있습니다.</p>
+    <div class="grid g2 mt48" data-rv>
+      <div class="card"><div class="no">구현</div>
+        <ul class="list"><li>연결 상태 머신(미연결 · 연결 중 · 연결 완료 · 실패): OBD와 ECU 두 채널이 모두 연결 완료일 때만 데이터 표시</li><li>폰에서 앱을 닫아도 차 화면이 단독으로 동작(Foreground Service)</li><li>폰과 화면 · 통신 스케줄을 동기화해, 보고 있는 페이지의 항목만 요청</li><li>스캐너 없이 확인하는 데모 모드, 값이 바뀔 때만 화면 갱신</li></ul></div>
+      <div class="card"><div class="no">심사 반려 3회 대응 · 2026.08 — 10</div>
+        <ul class="list"><li>1차: 폰 조작을 유도하는 버튼 → 정차 중에만 동작(ParkedOnlyOnClickListener)</li><li>2차: 게이지 없는 대시보드 페이지의 안내가 주행 중 노출 → 진입 자체를 정차 중 전용으로</li><li>3차: 빈 대시보드 문구 → 행동 유도가 없는 문구로 교체</li><li>지적된 곳만 고치면 다음 심사에서 다른 화면이 지적돼, 「주행 중 폰 조작을 유도하는가」를 기준으로 전체 화면을 다시 점검해 승인</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ P.02 ============ -->
-<section id="p2" class="section proj section-alt">
-  <div class="container">
-    <p class="eyebrow mono rv">P.02 · 프리셋 대시보드 (OBD)</p>
-    <h2 class="rv">차량마다 필요한 데이터만.</h2>
-    <p class="lead rv">B2B(인포카 비즈) 자산을 B2C에 이식·확장하면서, 하드코딩된 센서 매핑을
-    사용자 선택형 + 엔진 타입별 5종 프리셋으로 재설계.</p>
-
-    <div class="phone-grid rv">
-      <figure><div class="phone"><img src="assets/img/preset-driving.png" alt="주행 대시보드 — 속도·RPM·온도" loading="lazy"></div><figcaption class="mono">주행 · 속도·RPM·온도</figcaption></figure>
-      <figure><div class="phone"><img src="assets/img/preset-tpms.png" alt="TPMS 대시보드 — 4륜 압력·온도" loading="lazy"></div><figcaption class="mono">TPMS · 4륜 압력·온도</figcaption></figure>
-      <figure><div class="phone"><img src="assets/img/preset-battery.png" alt="배터리 대시보드 — SOC·전압·SOH" loading="lazy"></div><figcaption class="mono">배터리 · SOC·전압·SOH</figcaption></figure>
-      <figure><div class="phone"><img src="assets/img/preset-subbattery.png" alt="서브 배터리 대시보드 — 셀 편차" loading="lazy"></div><figcaption class="mono">서브 배터리 · 셀 편차</figcaption></figure>
+<!-- ============ P.07 대시보드 ============ -->
+<section id="p7" class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>P.07 · OBD 대시보드 · 2025.09 — 12 · 출시</div>
+    <h2 class="h2 sm" data-rv>차량마다 필요한 데이터만.</h2>
+    <p class="lead" data-rv>인포카 비즈의 대시보드를 인포카에 적용하면서, 코드에 고정돼 있던 센서 매핑을 사용자가 고르는 방식으로 바꾸고 제조사 ECU 데이터를 목적별 페이지로 구성했습니다.</p>
+    <div class="phones p3 mt48" data-rv>
+      <div class="phone"><div class="f"><img src="img/preset-driving.jpg" alt="주행" style="aspect-ratio:369/800;"></div><span>주행 · 속도 · 출력 · 온도</span></div>
+      <div class="phone"><div class="f"><img src="img/preset-tpms.jpg" alt="타이어" style="aspect-ratio:369/800;"></div><span>타이어 · 4륜 압력 · 온도</span></div>
+      <div class="phone"><div class="f"><img src="img/preset-battery.jpg" alt="배터리" style="aspect-ratio:369/800;"></div><span>배터리 · 잔량 · 전압 · 수명</span></div>
     </div>
-
-    <div class="table rv" role="table" aria-label="프리셋 대시보드 개선 지표">
-      <div class="tr th" role="row"><span role="columnheader">지표</span><span role="columnheader">Before</span><span role="columnheader">After</span><span role="columnheader">효과</span></div>
-      <div class="tr" role="row"><span role="cell">신규 항목 추가</span><span role="cell" class="mut">서너 군데 수정</span><span role="cell">한 곳만 수정</span><span role="cell" class="acc mono">간소화</span></div>
-      <div class="tr" role="row"><span role="cell">지원 엔진 타입</span><span role="cell" class="mut">2종</span><span role="cell">5종</span><span role="cell" class="acc mono">확장</span></div>
-      <div class="tr" role="row"><span role="cell">레이아웃 분기</span><span role="cell" class="mut">1종</span><span role="cell">4종</span><span role="cell" class="acc mono">확장</span></div>
-      <div class="tr" role="row"><span role="cell">사용자 매핑 옵션</span><span role="cell" class="mut">0 (하드코딩)</span><span role="cell">항목별 N:1 선택</span><span role="cell" class="acc mono">신규</span></div>
+    <div class="tbl mt48" data-rv>
+      <div class="r c-ba"><div>항목</div><div>전</div><div>후</div></div>
+      <div class="r c-ba"><div class="h">센서 항목 추가</div><div class="m">코드 서너 곳 수정</div><div>한 곳만 수정</div></div>
+      <div class="r c-ba"><div class="h">지원 엔진 타입</div><div class="m">2종</div><div>5종</div></div>
+      <div class="r c-ba"><div class="h">페이지 구성</div><div class="m">1종</div><div>4종(주행 · 타이어 · 배터리 · 보조 배터리)</div></div>
+      <div class="r c-ba"><div class="h">항목 매핑</div><div class="m">코드에 고정</div><div>항목별 선택, 고른 항목만 조회해 통신량 절감</div></div>
+      <div class="r c-ba"><div class="h">항목 구성 변경</div><div class="m">앱 배포</div><div>원격 설정으로 교체(iOS와 같은 형식, 실패 시 앱 내장 기본값)</div></div>
     </div>
   </div>
 </section>
 
-<!-- ============ P.03 ============ -->
-<section id="p3" class="section proj">
-  <div class="container">
-    <p class="eyebrow mono rv">P.03 · 광고 미디에이션 전환</p>
-    <h2 class="rv">배포 없이, 실시간으로<br>광고 정책을.</h2>
-    <p class="lead rv">단일 AdMob에서 5개 네트워크 워터폴 미디에이션으로 확장하고, Firebase Remote Config로
-    스토어 재배포 없이 광고 정책을 바꿀 수 있게 했습니다. 미디에이션은 2025.12 사업 판단으로 철수했고,
-    원격 제어 구조는 그대로 운영 중입니다.</p>
-
-    <div class="rev-grid rv">
-      <div class="rev-card rev-acc">
-        <span class="tile-label mono">정책 변경 경로</span>
-        <strong class="mono">무배포</strong>
-        <span class="tile-sub">스토어 재배포 → Remote Config 즉시 반영</span>
-      </div>
-      <div class="rev-card">
-        <span class="tile-label mono">미디에이션 운영</span>
-        <strong class="mono">~2025.12</strong>
-        <span class="tile-sub">5개 네트워크 구축·운영 후 철수 · 현재 AdMob 단일</span>
-      </div>
-    </div>
-    <p class="fineprint rv">담당 범위: 안드로이드 SDK 통합 · 미디에이션 매니저 구조 · UMP 동의 자동화 ·
-    Remote Config 정책 제어. 네트워크 선정과 철수 시점은 사업 결정.</p>
-
-    <div class="waterfall rv" aria-label="미디에이션 워터폴 순서 (2025.12 철수)">
-      <div class="wf"><span class="mono acc">최우선</span><strong>AppLovin</strong></div>
-      <span class="wf-sep mono" aria-hidden="true">›</span>
-      <div class="wf"><span class="mono">폴백 1</span><strong>ironSource</strong></div>
-      <span class="wf-sep mono" aria-hidden="true">›</span>
-      <div class="wf"><span class="mono">폴백 2</span><strong>Mintegral</strong></div>
-      <span class="wf-sep mono" aria-hidden="true">›</span>
-      <div class="wf"><span class="mono">폴백 3</span><strong>Pangle</strong></div>
-      <span class="wf-sep mono" aria-hidden="true">›</span>
-      <div class="wf"><span class="mono">폴백 4</span><strong>Unity Ads</strong></div>
-    </div>
-
-    <div class="table rv" role="table" aria-label="광고 미디에이션 개선 지표">
-      <div class="tr th" role="row"><span role="columnheader">지표</span><span role="columnheader">Before</span><span role="columnheader">After</span><span role="columnheader">효과</span></div>
-      <div class="tr" role="row"><span role="cell">미디에이션 네트워크</span><span role="cell" class="mut">AdMob 1개</span><span role="cell">AdMob + 5개</span><span role="cell" class="acc mono">워터폴</span></div>
-      <div class="tr" role="row"><span role="cell">광고 단위 ID</span><span role="cell" class="mut">~7개</span><span role="cell">12개</span><span role="cell" class="acc mono">세분화</span></div>
-      <div class="tr" role="row"><span role="cell">정책 변경 속도</span><span role="cell" class="mut">스토어 재배포</span><span role="cell">Remote Config 실시간</span><span role="cell" class="acc mono">즉시</span></div>
-      <div class="tr" role="row"><span role="cell">한국·일본 광고</span><span role="cell" class="mut">없음</span><span role="cell">자체 + AdMob 통합</span><span role="cell" class="acc mono">신규</span></div>
+<!-- ============ 그 밖 ============ -->
+<section id="more" class="sec alt">
+  <div class="wrap">
+    <div class="eyebrow" data-rv>그 밖의 작업 · 2022 — 2026</div>
+    <h2 class="h2 sm" data-rv>같은 기간에 맡은 기능들.</h2>
+    <div class="grid g3 mt48" data-rv>
+      <div class="card"><div class="k">2026.12 · 인포카 비즈 · 출시</div><div class="t">배차 종료 · 주차 위치 등록</div><div class="d">서버 API가 나오기 전에 목 저장소로 화면을 먼저 만들고 실제 API로 교체. 푸시 기반 「이용 중」 지속 알림. Compose · Navigation 3 · Orbit.</div></div>
+      <div class="card"><div class="k">2026.11 — 12 · 인포카 · 출시</div><div class="t">스플래시 광고</div><div class="d">광고를 미리 받아 두고 다음 실행 때 서버 대기 없이 표시. Worker로 하루 한 번 갱신, 오류가 나도 앱 시작을 막지 않게 처리.</div></div>
+      <div class="card"><div class="k">2026.08 — 10 · 인포카</div><div class="t">진단 결과 보고서</div><div class="d">제조사 데이터 진단 결과 PDF 발급 · 공유. 최대 30건 선택, 동시 다운로드 5개, 발급 요청은 자동 재시도 제외(중복 발급 방지).</div></div>
+      <div class="card"><div class="k">2026.02 — 08 · 인포카 비즈</div><div class="t">알림 센터</div><div class="d">「전체 선택 + 해제한 ID」로 불러오지 않은 페이지까지 선택 상태 유지. 태블릿은 목록 · 상세를 나란히(ListDetailPaneScaffold).</div></div>
+      <div class="card"><div class="k">2024.08 — 2025.05 · 인포카</div><div class="t">광고 수익화</div><div class="d">AdMob 미디에이션과 UMP 동의 흐름, Remote Config로 노출 제어. 이후 운영 정책 변경으로 AdMob 단일 구조로 정리했습니다.</div></div>
+      <div class="card"><div class="k">2022.10 — 2023.10 · 인포카</div><div class="t">차계부 리뉴얼</div><div class="d">단일 테이블을 정규화된 여러 테이블로 재설계하고 기존 사용자 데이터를 새 스키마로 이전. iOS 백업 데이터의 Android 복구 대응.</div></div>
     </div>
   </div>
 </section>
 
-<!-- ============ P.04 ============ -->
-<section id="p4" class="section proj section-alt">
-  <div class="container">
-    <p class="eyebrow mono rv">P.04 · 안드로이드 오토 플랫폼 확장</p>
-    <h2 class="rv">앱을 꺼도, 오토는 계속.</h2>
-    <p class="lead rv">Car App Library로 신규 안드로이드 오토 앱 개발. 앱과 오토 화면을 동기화하고,
-    앱을 종료해도 오토가 단독으로 동작하도록 구성. 화면은 메인·연결·대시보드·표준·안내 5종.</p>
-
-    <div class="auto-grid rv">
-      <figure><div class="auto-shot"><img src="assets/img/auto-main.png" alt="오토 메인 화면" loading="lazy"></div><figcaption class="mono">메인 · 연결·표준·제조사 대시보드</figcaption></figure>
-      <figure><div class="auto-shot"><img src="assets/img/auto-dashboard.png" alt="오토 표준 대시보드" loading="lazy"></div><figcaption class="mono">표준 대시보드 · 실시간 매개변수</figcaption></figure>
-      <figure><div class="auto-shot"><img src="assets/img/auto-connect.png" alt="오토 연결 화면" loading="lazy"></div><figcaption class="mono">연결 · 스캐너·ECU 상태</figcaption></figure>
-    </div>
-
-    <div class="note rv">
-      <strong>정책 제약 인식:</strong> 안드로이드 오토는 운전 중 안전을 위해 앱 카테고리별로 쓸 수 있는
-      템플릿이 제한됩니다. 이 앱은 리스트·페인·메시지 3종으로 구성했고, 폰에서 쓰던 그래픽 게이지는
-      오토 화면으로 옮기지 않았습니다. → 화면당 정보량을 줄이고, 권한·연결·구매·다운로드 상황별 안내 페이지 12종을
-      따로 만들어 대응.
-    </div>
-
-    <div class="auto-sm rv">
-      <h3 class="auto-h">연결 상태 머신 (0–3)</h3>
-      <p class="card-sub">OBD·ECU 두 채널의 상태를 코드로 명확히. 둘 다 2일 때만 데이터 표시.</p>
-      <div class="sm-list">
-        <div class="sm"><span class="sm-n mono">0</span>미연결<span class="sm-r mono mut">→ 안내 스크린</span></div>
-        <div class="sm"><span class="sm-n mono">1</span>연결 중<span class="sm-r mono mut">→ 스피너 표시</span></div>
-        <div class="sm sm-on"><span class="sm-n mono">2</span>연결 완료<span class="sm-r mono acc">→ 데이터 표시</span></div>
-        <div class="sm"><span class="sm-n mono">3</span>실패<span class="sm-r mono mut">→ 오류 안내</span></div>
-      </div>
+<!-- ============ 연락처 ============ -->
+<section id="contact" class="contact alt" style="background:#fff;">
+  <div class="wrap">
+    <h2 data-rv>읽어 주셔서<br>감사합니다.</h2>
+    <p class="sub" style="font-size:20px;margin-top:24px;" data-rv>궁금한 프로젝트가 있으면 번호로 말씀해 주세요. 결정 과정을 더 자세히 설명드리겠습니다.</p>
+    <div class="grid g3 cards" data-rv>
+      <a href="tel:01093762966"><div class="k">연락처</div><div class="v">010-9376-2966</div></a>
+      <a href="mailto:dkwkrhrh07@naver.com"><div class="k">이메일</div><div class="v">dkwkrhrh07@naver.com</div></a>
+      <a href="https://github.com/JayChoi07" target="_blank" rel="noopener"><div class="k">깃허브</div><div class="v">github.com/JayChoi07</div></a>
     </div>
   </div>
+  <div class="foot"><div>최정원 · 안드로이드 엔지니어</div><div class="r">PORTFOLIO · 2026.12</div></div>
 </section>
 
-</main>
+<script>
+(function(){
+  // 경력 기간: 2022.08 기준
+  var s = new Date(2022, 7, 1), n = new Date();
+  var m = (n.getFullYear() - s.getFullYear()) * 12 + (n.getMonth() - s.getMonth()) + 1;
+  var y = Math.floor(m / 12), r = m % 12, t = y + '년' + (r ? ' ' + r + '개월' : '');
+  ['exp1', 'exp2'].forEach(function(id){ var e = document.getElementById(id); if (e) e.textContent = t; });
+  var h = document.getElementById('heroYear'); if (h) h.textContent = y;
 
-<!-- ============ CONTACT ============ -->
-<footer id="contact" class="section contact">
-  <div class="container">
-    <p class="eyebrow mono rv">CONTACT</p>
-    <h2 class="contact-title rv">읽어주셔서<br>감사합니다.</h2>
-    <p class="lead rv">다음 4년을 함께할 팀을 찾고 있습니다.</p>
-    <div class="contact-grid rv">
-      <a href="tel:01093762966"><span class="tile-label mono">연락처</span><strong class="mono">010-9376-2966</strong></a>
-      <a href="mailto:dkwkrhrh07@naver.com"><span class="tile-label mono">이메일</span><strong class="mono">dkwkrhrh07@naver.com</strong></a>
-      <a href="https://github.com/JayChoi07" target="_blank" rel="noopener"><span class="tile-label mono">깃허브</span><strong class="mono">github.com/JayChoi07</strong></a>
-    </div>
-    <div class="foot rv">
-      <span class="mono">최정원 · ANDROID ENGINEER</span>
-      <span class="mono">PORTFOLIO · 2026</span>
-    </div>
-  </div>
-</footer>
+  var bar = document.getElementById('bar');
+  function onScroll(){
+    var d = document.documentElement, max = d.scrollHeight - d.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? d.scrollTop / max : 0) + ')';
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-</div><!-- /#smooth-content -->
-</div><!-- /#smooth-wrapper -->
-
-<!-- 스크린샷 확대 — smooth-wrapper 바깥이라야 transform 영향을 안 받는다 -->
-<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="스크린샷 확대">
-  <button class="lightbox-close mono" type="button" aria-label="닫기">ESC ✕</button>
-  <div class="lightbox-stage"></div>
-  <p class="lightbox-cap mono"></p>
-</div>
-
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="vendor/SplitText.min.js"></script>
-<script src="vendor/ScrollSmoother.min.js"></script>
-<script src="vendor/Flip.min.js"></script>
-<script src="js/network.js"></script>
-<script src="js/main.js"></script>
+  var els = document.querySelectorAll('[data-rv]');
+  if (!('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function(en){
+    en.forEach(function(x){ if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
 </body>
 </html>
