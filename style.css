@@ -223,3 +223,18 @@ section[id]{scroll-margin-top:56px;}
   .nav{position:static;} .progress{display:none;}
   .js [data-rv]{opacity:1!important;transform:none!important;}
 }
+
+/* SA 사본(sa/index.html) 전용 · 루트 페이지에는 쓰이지 않는 클래스만 추가 */
+.hero.sa h1{font-size:64px;line-height:1.1;}
+.hero.sa .stats b{font-size:32px;}
+.ba.chain{grid-template-columns:1fr 44px 1fr 44px 1fr;}
+.c-sdk{grid-template-columns:.7fr 1fr 1.1fr 1.7fr;}
+@media (max-width:900px){
+  .hero.sa h1{font-size:36px;} .hero.sa .stats b{font-size:28px;}
+  .ba.chain{grid-template-columns:1fr;}
+}
+@media (min-width:901px){
+  .sa-page .sec{padding:72px 0;}
+  .sa-page .split{grid-template-columns:1fr 220px;}
+  .sa-page .label{margin:48px 0 18px;}
+}
